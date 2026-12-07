@@ -46,7 +46,7 @@ user_pref('ui.key.menuAccessKey', 18);
 user_pref('ui.key.menuAccessKeyFocuses', false);
 
 /// Behave in the fullscreen mode as in the window mode
-user_pref('full-screen-api.ignore-widgets', true);
+/// user_pref('full-screen-api.ignore-widgets', true);
 
 /// Prevent save password popup from appearing when entering passwords in
 /// password fields
